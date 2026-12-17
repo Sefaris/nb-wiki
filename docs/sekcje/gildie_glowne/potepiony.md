@@ -53,7 +53,7 @@ Aby ukończyć to zadanie trzeba ukończyć zadania zlecone nam przez Remusa lub
 __Zleca: Fryderyk__
 
 Zadanie zleca nam Fryderyk po uprzedniej rozmowie z Remusem, mówi nam on o bandytach, którzy odkryli dolinę, ponieważ go śledzili.
-Zabijamy bandytów znajdujących się przed wyjściem z doliny i wracamy do Fryderyka, który daje nam w nagrodę klucz do wieży z zagadką.
+Zabijamy bandytów znajdujących się przed wyjściem z doliny i wracamy do Fryderyka, który daje nam w nagrodę klucz do wieży z zagadką. Rozwiązanie: Środek, prawo, lewo.
 
 ## Porządki w krypcie (2R) {#porzadki-w-krypcie-2r}
 __Zleca: Remus__
